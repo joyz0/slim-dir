@@ -1,0 +1,30 @@
+{
+  "name": "slim",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "slim": "dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsx src/index.tsx",
+    "build": "tsup src/index.tsx --format esm --out-dir dist --clean --banner.js '#!/usr/bin/env node'",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "ink": "^7.0.0",
+    "ink-text-input": "^6.0.0",
+    "p-limit": "^6.2.0",
+    "react": "^19.1.0",
+    "trash": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.2",
+    "ink-testing-library": "^3.0.0",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0"
+  }
+}
